@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bassam ♥️ Fatima</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #11100f;
+      color: #f7f1e6;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .hero {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 30px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(
+        circle,
+        rgba(201, 169, 104, 0.16),
+        transparent 70%
+      );
+      filter: blur(10px);
+    }
+
+    .frame {
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(201, 169, 104, 0.35);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      animation: appear 2s ease forwards;
+    }
+
+    .small {
+      color: #c9aa70;
+      letter-spacing: 5px;
+      font-size: 13px;
+      margin-bottom: 35px;
+    }
+
+    .names {
+      font-size: clamp(48px, 13vw, 95px);
+      font-weight: 400;
+      line-height: 1.05;
+      margin: 0;
+    }
+
+    .heart {
+      color: #c9aa70;
+      font-size: 0.65em;
+      margin: 0 10px;
+    }
+
+    .date {
+      margin-top: 28px;
+      font-size: 21px;
+      letter-spacing: 5px;
+      color: #d9c7a5;
+    }
+
+    .verse {
+      margin: 42px auto 0;
+      font-size: 21px;
+      line-height: 2;
+      color: #e8dfd0;
+    }
+
+    .open {
+      display: inline-block;
+      margin-top: 45px;
+      padding: 14px 30px;
+      border: 1px solid #c9aa70;
+      color: #f7f1e6;
+      text-decoration: none;
+      transition: 0.4s;
+    }
+
+    .open:hover {
+      background: #c9aa70;
+      color: #11100f;
+    }
+
+    section {
+      padding: 90px 22px;
+      max-width: 720px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h2 {
+      color: #c9aa70;
+      font-weight: 400;
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    .line {
+      width: 55px;
+      height: 1px;
+      background: #c9aa70;
+      margin: 0 auto 30px;
+    }
+
+    .info {
+      font-size: 21px;
+      line-height: 2;
+    }
+
+    .card {
+      border: 1px solid rgba(201, 169, 104, 0.3);
+      padding: 30px 20px;
+      background: rgba(255,255,255,0.025);
+    }
+
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 30px;
+    }
+
+    .countdown div {
+      border: 1px solid rgba(201, 169, 104, 0.25);
+      padding: 15px 4px;
+    }
+
+    .number {
+      display: block;
+      font-size: 29px;
+      color: #d8bd88;
+    }
+
+    .label {
+      font-size: 12px;
+      color: #aaa092;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 14px 28px;
+      border: 1px solid #c9aa70;
+      color: #f7f1e6;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 60px 20px;
+      color: #a99d89;
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .verse {
+        font-size: 18px;
+      }
+
+      .info {
+        font-size: 19px;
+      }
+
+      .countdown .number {
+        font-size: 23px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- OPENING -->
+
+  <div class="hero">
+
+    <div class="frame"></div>
+
+    <div class="hero-content">
+
+      <div class="small">
+        بِكُلِّ الحُبّ
+      </div>
+
+      <h1 class="names">
+        Bassam
+        <span class="heart">♥️</span>
+        Fatima
+      </h1>
+
+      <div class="date">
+        06 · 10 · 2026
+      </div>
+
+      <div class="verse">
+        «أَتَيْتُهَا، وَفِي قَلْبِي لَهَا وَطَرٌ…»
+      </div>
+
+      <a href="#invitation" class="open">
+        اِفتحوا دعوتنا
+      </a>
+
+    </div>
+
+  </div>
+
+
+  <!-- INVITATION -->
+
+  <section id="invitation">
+
+    <h2>
+      يومنا الكبير
+    </h2>
+
+    <div class="line"></div>
+
+    <div class="card info">
+
+      الثلاثاء<br>
+
+      <strong>
+        ٦ تشرين الأول ٢٠٢٦
+      </strong>
+
+      <br><br>
+
+      Lalaland<br>
+      الصرفند
+
+    </div>
+
+  </section>
+
+
+  <!-- RSVP -->
+
+  <section>
+
+    <h2>
+      ننتظركم 🤍
+    </h2>
+
+    <div class="line"></div>
+
+    <p class="info">
+
+      يسعدنا أن تشاركونا أجمل ليلة
+      في حياتنا.
+
+    </p>
+
+    <a
+      class="button"
+      href="https://docs.google.com/forms/d/e/1FAIpQLSeKvNTjXD9WTgxtQiHk9a458novvyNFnKJ76aOxDxalsbKdjg/viewform?usp=dialog"
+      target="_blank"
+    >
+      💌 تأكيد الحضور
+    </a>
+
+  </section>
+
+
+  <!-- LOCATION -->
+
+  <section>
+
+    <h2>
+      المكان
+    </h2>
+
+    <div class="line"></div>
+
+    <p class="info">
+
+      Lalaland<br>
+      Sarafand
+
+    </p>
+
+    <a
+      class="button"
+      href="https://maps.app.goo.gl/1f9cspKWmxJrocg49?g_st=ic"
+      target="_blank"
+    >
+      📍 الوصول إلى الحفل
+    </a>
+
+  </section>
+
+
+  <!-- COUNTDOWN -->
+
+  <section>
+
+    <h2>
+      إلى أن نلتقي
+    </h2>
+
+    <div class="line"></div>
+
+    <div class="countdown">
+
+      <div>
+        <span class="number" id="days">0</span>
+        <span class="label">يوم</span>
+      </div>
+
+      <div>
+        <span class="number" id="hours">0</span>
+        <span class="label">ساعة</span>
+      </div>
+
+      <div>
+        <span class="number" id="minutes">0</span>
+        <span class="label">دقيقة</span>
+      </div>
+
+      <div>
+        <span class="number" id="seconds">0</span>
+        <span class="label">ثانية</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- END -->
+
+  <footer>
+
+    Bassam ♥️ Fatima
+
+    <br><br>
+
+    06 · 10 · 2026
+
+    <br><br>
+
+    بالحُب تبدأ الحكاية 🤍
+
+  </footer>
+
+
+  <script>
+
+    const weddingDate =
+      new Date("2026-10-06T20:00:00+03:00").getTime();
+
+    function updateCountdown() {
+
+      const now = new Date().getTime();
+
+      let distance = weddingDate - now;
+
+      if (distance < 0) {
+        distance = 0;
+      }
+
+      const days =
+        Math.floor(distance / (1000 * 60 * 60 * 24));
+
+      const hours =
+        Math.floor(
+          (distance % (1000 * 60 * 60 * 24))
+          / (1000 * 60 * 60)
+        );
+
+      const minutes =
+        Math.floor(
+          (distance % (1000 * 60 * 60))
+          / (1000 * 60)
+        );
+
+      const seconds =
+        Math.floor(
+          (distance % (1000 * 60))
+          / 1000
+        );
+
+      document.getElementById("days").textContent = days;
+
+      document.getElementById("hours").textContent =
+        String(hours).padStart(2, "0");
+
+      document.getElementById("minutes").textContent =
+        String(minutes).padStart(2, "0");
+
+      document.getElementById("seconds").textContent =
+        String(seconds).padStart(2, "0");
+
+    }
+
+    updateCountdown();
+
+    setInterval(updateCountdown, 1000);
+
+  </script>
+
+</body>
+</html>
