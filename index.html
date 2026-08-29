@@ -6,7 +6,11 @@
 
   <title>Bassam ♥️ Fatima</title>
 
+  <meta name="theme-color" content="#0d0c0b">
+
   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600&display=swap');
+
     * {
       box-sizing: border-box;
     }
@@ -17,172 +21,238 @@
 
     body {
       margin: 0;
-      background: #11100f;
-      color: #f7f1e6;
-      font-family: Georgia, "Times New Roman", serif;
+      background: #0d0c0b;
+      color: #f6f0e6;
+      font-family: "Amiri", serif;
+      overflow-x: hidden;
     }
 
-    .hero {
-      min-height: 100vh;
+    /* ---------- OPENING ---------- */
+
+    .opening {
       min-height: 100svh;
+      position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 30px 20px;
-      position: relative;
       overflow: hidden;
+      background:
+        radial-gradient(
+          circle at center,
+          rgba(190, 157, 91, 0.13),
+          transparent 38%
+        ),
+        #0d0c0b;
     }
 
-    .hero::before {
-      content: "";
+    .opening-frame {
       position: absolute;
-      width: 500px;
-      height: 500px;
+      inset: 18px;
+      border: 1px solid rgba(201, 170, 108, 0.35);
+      pointer-events: none;
+    }
+
+    .gold-orb {
+      position: absolute;
+      width: 420px;
+      height: 420px;
       border-radius: 50%;
       background: radial-gradient(
         circle,
-        rgba(201, 169, 104, 0.16),
-        transparent 70%
+        rgba(201,170,108,0.09),
+        transparent 68%
       );
-      filter: blur(10px);
+      filter: blur(8px);
+      animation: breathing 6s ease-in-out infinite;
     }
 
-    .frame {
-      position: absolute;
-      inset: 18px;
-      border: 1px solid rgba(201, 169, 104, 0.35);
-    }
-
-    .hero-content {
+    .opening-content {
       position: relative;
       z-index: 2;
-      animation: appear 2s ease forwards;
+      padding: 25px;
+      animation: entrance 2.2s ease forwards;
     }
 
-    .small {
-      color: #c9aa70;
+    .eyebrow {
+      color: #c8ab73;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 14px;
       letter-spacing: 5px;
-      font-size: 13px;
-      margin-bottom: 35px;
+      margin-bottom: 32px;
     }
 
     .names {
-      font-size: clamp(48px, 13vw, 95px);
-      font-weight: 400;
-      line-height: 1.05;
       margin: 0;
+      font-family: "Amiri", serif;
+      font-weight: 400;
+      font-size: clamp(52px, 15vw, 100px);
+      line-height: 1;
     }
 
     .heart {
-      color: #c9aa70;
-      font-size: 0.65em;
-      margin: 0 10px;
+      color: #c8ab73;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 0.58em;
+      margin: 0 8px;
+      vertical-align: middle;
     }
 
     .date {
       margin-top: 28px;
-      font-size: 21px;
-      letter-spacing: 5px;
-      color: #d9c7a5;
+      color: #d9c9aa;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 22px;
+      letter-spacing: 6px;
     }
 
     .verse {
+      max-width: 520px;
       margin: 42px auto 0;
+      color: #e9dfd0;
       font-size: 21px;
-      line-height: 2;
-      color: #e8dfd0;
+      line-height: 2.1;
     }
 
-    .open {
+    .open-button {
       display: inline-block;
-      margin-top: 45px;
-      padding: 14px 30px;
-      border: 1px solid #c9aa70;
-      color: #f7f1e6;
+      margin-top: 42px;
+      padding: 14px 32px;
+      border: 1px solid #c8ab73;
+      color: #f6f0e6;
       text-decoration: none;
-      transition: 0.4s;
+      font-size: 16px;
+      transition: all 0.45s ease;
     }
 
-    .open:hover {
-      background: #c9aa70;
-      color: #11100f;
+    .open-button:hover {
+      background: #c8ab73;
+      color: #0d0c0b;
+      transform: translateY(-2px);
     }
 
-    section {
+    /* ---------- SECTIONS ---------- */
+
+    section:not(.opening) {
       padding: 90px 22px;
-      max-width: 720px;
+      max-width: 760px;
       margin: auto;
       text-align: center;
     }
 
+    .section-label {
+      font-family: "Cormorant Garamond", serif;
+      color: #c8ab73;
+      font-size: 15px;
+      letter-spacing: 4px;
+      margin-bottom: 10px;
+    }
+
     h2 {
-      color: #c9aa70;
+      margin: 0 0 22px;
+      font-size: 31px;
       font-weight: 400;
-      font-size: 30px;
-      margin-bottom: 20px;
+      color: #eee4d4;
     }
 
-    .line {
-      width: 55px;
+    .divider {
+      width: 58px;
       height: 1px;
-      background: #c9aa70;
-      margin: 0 auto 30px;
+      background: #c8ab73;
+      margin: 0 auto 32px;
+      opacity: 0.75;
     }
 
-    .info {
-      font-size: 21px;
-      line-height: 2;
+    .text {
+      font-size: 20px;
+      line-height: 2.1;
+      color: #ddd3c3;
     }
 
-    .card {
-      border: 1px solid rgba(201, 169, 104, 0.3);
-      padding: 30px 20px;
+    .luxury-card {
+      padding: 35px 22px;
+      border: 1px solid rgba(200,171,115,0.30);
       background: rgba(255,255,255,0.025);
     }
 
-    .countdown {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 8px;
-      margin-top: 30px;
+    .luxury-card strong {
+      color: #d7bd8d;
     }
 
-    .countdown div {
-      border: 1px solid rgba(201, 169, 104, 0.25);
-      padding: 15px 4px;
-    }
+    /* ---------- RSVP ---------- */
 
-    .number {
-      display: block;
-      font-size: 29px;
-      color: #d8bd88;
-    }
-
-    .label {
-      font-size: 12px;
-      color: #aaa092;
+    .rsvp-section {
+      background:
+        linear-gradient(
+          to bottom,
+          #0d0c0b,
+          #141210,
+          #0d0c0b
+        );
     }
 
     .button {
       display: inline-block;
       margin-top: 28px;
-      padding: 14px 28px;
-      border: 1px solid #c9aa70;
-      color: #f7f1e6;
+      padding: 14px 30px;
+      border: 1px solid #c8ab73;
+      color: #f6f0e6;
       text-decoration: none;
+      transition: 0.4s ease;
     }
+
+    .button:hover {
+      background: #c8ab73;
+      color: #0d0c0b;
+    }
+
+    /* ---------- COUNTDOWN ---------- */
+
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 9px;
+      margin-top: 35px;
+    }
+
+    .count-box {
+      padding: 18px 4px;
+      border: 1px solid rgba(200,171,115,0.25);
+      background: rgba(255,255,255,0.018);
+    }
+
+    .count-number {
+      display: block;
+      color: #d8bd8c;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 32px;
+    }
+
+    .count-label {
+      color: #9e9587;
+      font-size: 12px;
+    }
+
+    /* ---------- FOOTER ---------- */
 
     footer {
+      padding: 75px 20px 90px;
       text-align: center;
-      padding: 60px 20px;
-      color: #a99d89;
+      color: #a69a87;
+      border-top: 1px solid rgba(200,171,115,0.12);
     }
 
-    @keyframes appear {
+    footer .footer-names {
+      color: #d4bd91;
+      font-size: 26px;
+    }
+
+    /* ---------- ANIMATIONS ---------- */
+
+    @keyframes entrance {
       from {
         opacity: 0;
-        transform: translateY(25px);
+        transform: translateY(28px);
       }
 
       to {
@@ -191,108 +261,144 @@
       }
     }
 
+    @keyframes breathing {
+      0%,100% {
+        transform: scale(0.95);
+        opacity: 0.7;
+      }
+
+      50% {
+        transform: scale(1.08);
+        opacity: 1;
+      }
+    }
+
+    /* ---------- MOBILE ---------- */
+
     @media (max-width: 480px) {
+
+      .opening-frame {
+        inset: 12px;
+      }
+
       .verse {
         font-size: 18px;
       }
 
-      .info {
-        font-size: 19px;
+      .text {
+        font-size: 18px;
       }
 
-      .countdown .number {
-        font-size: 23px;
+      .count-number {
+        font-size: 25px;
+      }
+
+      .count-label {
+        font-size: 11px;
       }
     }
   </style>
 </head>
 
+
 <body>
 
-  <!-- OPENING -->
 
-  <div class="hero">
+  <!-- =========================
+       OPENING
+  ========================== -->
 
-    <div class="frame"></div>
+  <section class="opening">
 
-    <div class="hero-content">
+    <div class="opening-frame"></div>
 
-      <div class="small">
+    <div class="gold-orb"></div>
+
+    <div class="opening-content">
+
+      <div class="eyebrow">
         بِكُلِّ الحُبّ
       </div>
 
       <h1 class="names">
-        Bassam
+        بَسّام
         <span class="heart">♥️</span>
-        Fatima
+        فاطمة
       </h1>
 
       <div class="date">
         06 · 10 · 2026
       </div>
 
-      <div class="verse">
+      <p class="verse">
         «أَتَيْتُهَا، وَفِي قَلْبِي لَهَا وَطَرٌ…»
-      </div>
+      </p>
 
-      <a href="#invitation" class="open">
+      <a
+        href="#invitation"
+        class="open-button"
+      >
         اِفتحوا دعوتنا
       </a>
-
-    </div>
-
-  </div>
-
-
-  <!-- INVITATION -->
-
-  <section id="invitation">
-
-    <h2>
-      يومنا الكبير
-    </h2>
-
-    <div class="line"></div>
-
-    <div class="card info">
-
-      الثلاثاء<br>
-
-      <strong>
-        ٦ تشرين الأول ٢٠٢٦
-      </strong>
-
-      <br><br>
-
-      Lalaland<br>
-      الصرفند
 
     </div>
 
   </section>
 
 
-  <!-- RSVP -->
+  <!-- =========================
+       WELCOME
+  ========================== -->
 
-  <section>
+  <section id="invitation">
+
+    <div class="section-label">
+      OUR STORY
+    </div>
+
+    <h2>
+      بداية عمرٍ جديد
+    </h2>
+
+    <div class="divider"></div>
+
+    <p class="text">
+      بكل الحب والفرح، ندعوكم لمشاركتنا
+      أجمل ليلة في حياتنا،
+      والاحتفال معنا ببداية فصلٍ جديد.
+    </p>
+
+  </section>
+
+
+  <!-- =========================
+       RSVP
+  ========================== -->
+
+  <section class="rsvp-section">
+
+    <div class="section-label">
+      RSVP
+    </div>
 
     <h2>
       ننتظركم 🤍
     </h2>
 
-    <div class="line"></div>
+    <div class="divider"></div>
 
-    <p class="info">
-
-      يسعدنا أن تشاركونا أجمل ليلة
-      في حياتنا.
-
+    <p class="text">
+      وجودكم معنا هو أجمل ما يمكن أن نهديه
+      لهذه الليلة.
+      <br>
+      يرجى تأكيد حضوركم.
     </p>
 
     <a
       class="button"
       href="https://docs.google.com/forms/d/e/1FAIpQLSeKvNTjXD9WTgxtQiHk9a458novvyNFnKJ76aOxDxalsbKdjg/viewform?usp=dialog"
       target="_blank"
+      rel="noopener"
     >
       💌 تأكيد الحضور
     </a>
@@ -300,64 +406,127 @@
   </section>
 
 
-  <!-- LOCATION -->
+  <!-- =========================
+       EVENT
+  ========================== -->
 
   <section>
 
+    <div class="section-label">
+      THE WEDDING
+    </div>
+
     <h2>
-      المكان
+      تفاصيل الليلة
     </h2>
 
-    <div class="line"></div>
+    <div class="divider"></div>
 
-    <p class="info">
+    <div class="luxury-card text">
 
-      Lalaland<br>
-      Sarafand
+      الثلاثاء
 
-    </p>
+      <br>
 
-    <a
-      class="button"
-      href="https://maps.app.goo.gl/1f9cspKWmxJrocg49?g_st=ic"
-      target="_blank"
-    >
-      📍 الوصول إلى الحفل
-    </a>
+      <strong>
+        ٦ تشرين الأول ٢٠٢٦
+      </strong>
+
+      <br><br>
+
+      Lalaland
+
+      <br>
+
+      الصرفند
+
+      <br><br>
+
+      <a
+        class="button"
+        href="https://maps.app.goo.gl/1f9cspKWmxJrocg49?g_st=ic"
+        target="_blank"
+        rel="noopener"
+      >
+        📍 الوصول إلى الحفل
+      </a>
+
+    </div>
 
   </section>
 
 
-  <!-- COUNTDOWN -->
+  <!-- =========================
+       COUNTDOWN
+  ========================== -->
 
   <section>
+
+    <div class="section-label">
+      COUNTDOWN
+    </div>
 
     <h2>
       إلى أن نلتقي
     </h2>
 
-    <div class="line"></div>
+    <div class="divider"></div>
 
     <div class="countdown">
 
-      <div>
-        <span class="number" id="days">0</span>
-        <span class="label">يوم</span>
+      <div class="count-box">
+        <span
+          class="count-number"
+          id="days"
+        >
+          0
+        </span>
+
+        <span class="count-label">
+          يوم
+        </span>
       </div>
 
-      <div>
-        <span class="number" id="hours">0</span>
-        <span class="label">ساعة</span>
+
+      <div class="count-box">
+        <span
+          class="count-number"
+          id="hours"
+        >
+          0
+        </span>
+
+        <span class="count-label">
+          ساعة
+        </span>
       </div>
 
-      <div>
-        <span class="number" id="minutes">0</span>
-        <span class="label">دقيقة</span>
+
+      <div class="count-box">
+        <span
+          class="count-number"
+          id="minutes"
+        >
+          0
+        </span>
+
+        <span class="count-label">
+          دقيقة
+        </span>
       </div>
 
-      <div>
-        <span class="number" id="seconds">0</span>
-        <span class="label">ثانية</span>
+
+      <div class="count-box">
+        <span
+          class="count-number"
+          id="seconds"
+        >
+          0
+        </span>
+
+        <span class="count-label">
+          ثانية
+        </span>
       </div>
 
     </div>
@@ -365,75 +534,118 @@
   </section>
 
 
-  <!-- END -->
+  <!-- =========================
+       CLOSING
+  ========================== -->
 
   <footer>
 
-    Bassam ♥️ Fatima
+    <div class="footer-names">
+      بَسّام ♥️ فاطمة
+    </div>
 
-    <br><br>
+    <br>
 
     06 · 10 · 2026
 
     <br><br>
 
-    بالحُب تبدأ الحكاية 🤍
+    <span>
+      بالحُب تبدأ الحكاية 🤍
+    </span>
 
   </footer>
 
 
+  <!-- =========================
+       COUNTDOWN SCRIPT
+  ========================== -->
+
   <script>
+
+    /*
+      Wedding date:
+      6 October 2026
+      8:00 PM
+      Lebanon time (+03:00)
+    */
 
     const weddingDate =
       new Date("2026-10-06T20:00:00+03:00").getTime();
 
+
     function updateCountdown() {
 
-      const now = new Date().getTime();
+      const now =
+        new Date().getTime();
 
-      let distance = weddingDate - now;
+      let distance =
+        weddingDate - now;
+
 
       if (distance < 0) {
         distance = 0;
       }
 
+
       const days =
-        Math.floor(distance / (1000 * 60 * 60 * 24));
+        Math.floor(
+          distance /
+          (1000 * 60 * 60 * 24)
+        );
+
 
       const hours =
         Math.floor(
-          (distance % (1000 * 60 * 60 * 24))
-          / (1000 * 60 * 60)
+          (distance %
+          (1000 * 60 * 60 * 24)) /
+          (1000 * 60 * 60)
         );
+
 
       const minutes =
         Math.floor(
-          (distance % (1000 * 60 * 60))
-          / (1000 * 60)
+          (distance %
+          (1000 * 60 * 60)) /
+          (1000 * 60)
         );
+
 
       const seconds =
         Math.floor(
-          (distance % (1000 * 60))
-          / 1000
+          (distance %
+          (1000 * 60)) /
+          1000
         );
 
-      document.getElementById("days").textContent = days;
 
-      document.getElementById("hours").textContent =
+      document.getElementById("days")
+        .textContent = days;
+
+
+      document.getElementById("hours")
+        .textContent =
         String(hours).padStart(2, "0");
 
-      document.getElementById("minutes").textContent =
+
+      document.getElementById("minutes")
+        .textContent =
         String(minutes).padStart(2, "0");
 
-      document.getElementById("seconds").textContent =
+
+      document.getElementById("seconds")
+        .textContent =
         String(seconds).padStart(2, "0");
 
     }
 
+
     updateCountdown();
 
-    setInterval(updateCountdown, 1000);
+    setInterval(
+      updateCountdown,
+      1000
+    );
 
   </script>
 
